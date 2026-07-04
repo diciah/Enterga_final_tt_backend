@@ -1,0 +1,21 @@
+{
+  "name": "pre-entrega",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "API REST para gestión de productos con Express, Firebase y JWT",
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "firebase": "^12.15.0",
+    "jsonwebtoken": "^9.0.3"
+  }
+}
